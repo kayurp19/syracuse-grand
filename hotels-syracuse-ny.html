@@ -5,33 +5,33 @@
 <script src="./consent-init.js?v=20261028a"></script>
 <!-- Optional analytics is loaded only by consent-init.js after opt-in. -->
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Hotels in Syracuse, NY · Syracuse Grand · Free Breakfast</title>
-<meta name="description" content="Looking for hotels in Syracuse, NY? Syracuse Grand in Liverpool: 61 rooms, free hot breakfast, free parking, indoor pool, pet-friendly. Minutes from SYR airport, Destiny USA, SU." />
+<title>Hotels in Syracuse, NY | Syracuse Grand in Liverpool</title>
+<meta name="description" content="Syracuse Grand is a 61-room hotel in Liverpool, NY, 4.7 miles from Syracuse Airport. Free hot breakfast and parking, indoor pool and hot tub. Book direct." />
 <link rel="canonical" href="https://www.syracusegrand.com/hotels-syracuse-ny" />
 
 <meta name="geo.region" content="US-NY" />
 <meta name="geo.placename" content="Liverpool" />
-<meta name="geo.position" content="43.118;-76.208" />
-<meta name="ICBM" content="43.118, -76.208" />
+<meta name="geo.position" content="43.1065;-76.1878" />
+<meta name="ICBM" content="43.1065, -76.1878" />
 
-<meta property="og:type" content="article" />
+<meta property="og:type" content="website" />
 <meta property="og:site_name" content="Syracuse Grand" />
 <meta property="og:locale" content="en_US" />
-<meta property="og:title" content="Hotels in Syracuse, NY · Syracuse Grand · Free Breakfast" />
-<meta property="og:description" content="61 rooms, free breakfast, free parking, indoor pool, pet-friendly. Minutes from airport, Destiny USA, SU campus, Micron Clay, and the NYS Fair." />
+<meta property="og:title" content="Hotels in Syracuse, NY | Syracuse Grand in Liverpool" />
+<meta property="og:description" content="In Liverpool, just north of Syracuse: free hot breakfast and parking, indoor pool and hot tub, 4.7 miles from the SYR terminal." />
 <meta property="og:image" content="https://www.syracusegrand.com/assets/images/exterior.jpg" />
 <meta property="og:url" content="https://www.syracusegrand.com/hotels-syracuse-ny" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Hotels in Syracuse, NY · Syracuse Grand · Free Breakfast" />
-<meta name="twitter:description" content="61 rooms, free breakfast, free parking, indoor pool, pet-friendly. Minutes from everything." />
+<meta name="twitter:title" content="Hotels in Syracuse, NY | Syracuse Grand in Liverpool" />
+<meta name="twitter:description" content="In Liverpool, just north of Syracuse: free hot breakfast and parking, indoor pool and hot tub, 4.7 miles from the SYR terminal." />
 <meta name="twitter:image" content="https://www.syracusegrand.com/assets/images/exterior.jpg" />
 
 <link rel="icon" href="./assets/images/logo-mark.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="./style.css?v=20260509k" />
+<link rel="stylesheet" href="./style.css?v=20261130a" />
 
 <script type="application/ld+json">
 {
@@ -43,6 +43,8 @@
   "telephone": "+1-315-701-4400",
   "image": "https://www.syracusegrand.com/assets/images/exterior.jpg",
   "priceRange": "$$",
+  "numberOfRooms": 61,
+  "petsAllowed": true,
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "136 Transistor Pkwy",
@@ -51,19 +53,57 @@
     "postalCode": "13088",
     "addressCountry": "US"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 43.118, "longitude": -76.208 },
-  "starRating": { "@type": "Rating", "ratingValue": "3" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "3.7", "reviewCount": "1014" },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.1065,
+    "longitude": -76.1878
+  },
   "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Free hot breakfast", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Indoor pool", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Hot tub", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Fitness center", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Pet-friendly", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Business center", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Meeting rooms", "value": true }
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Free hot breakfast",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Free parking",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Free Wi-Fi",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Indoor pool",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Hot tub",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Fitness center",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Business center",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Meeting room",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Pet-friendly",
+      "value": true
+    }
   ]
 }
 </script>
@@ -72,13 +112,62 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What are the best hotels in Syracuse, NY?", "acceptedAnswer": { "@type": "Answer", "text": "Syracuse Grand in Liverpool is one of the best-value hotels in the Syracuse, NY metro — 61 renovated rooms, free hot breakfast, free parking, indoor pool and hot tub, and a 24/7 front desk, with quick access to Syracuse Hancock International Airport (SYR), Destiny USA, Syracuse University, the NYS Fairgrounds, and the Micron Clay megafab." } },
-    { "@type": "Question", "name": "Where should I stay in Syracuse, NY?", "acceptedAnswer": { "@type": "Answer", "text": "Liverpool, NY (just north of Syracuse) is the most convenient base for visitors. You're 4.7 driving miles from the Syracuse Hancock International Airport (SYR) passenger terminal, 4 miles from Destiny USA, 6 miles from Syracuse University and the JMA Dome, 7 miles from the NYS Fairgrounds, and 6 miles from the Micron Clay site — without paying downtown parking rates." } },
-    { "@type": "Question", "name": "Are there pet-friendly hotels in Syracuse, NY?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Syracuse Grand welcomes dogs under 50 lbs for $25 per night with no maximum stay. We're a 4-minute walk from a grass area and a short drive from Onondaga Lake Park." } },
-    { "@type": "Question", "name": "What is the cheapest hotel in Syracuse, NY with free breakfast?", "acceptedAnswer": { "@type": "Answer", "text": "Syracuse Grand offers free hot breakfast, free parking, and free WiFi included in every rate — typically $20–60 less per night than comparable downtown hotels with paid amenities. Book direct at syracusegrand.com or call (315) 701-4400 for the best rate." } },
-    { "@type": "Question", "name": "How far is Syracuse Grand from downtown Syracuse?", "acceptedAnswer": { "@type": "Answer", "text": "About 6 miles, or 10–12 minutes via I-81 South. We're at 136 Transistor Pkwy in Liverpool — close enough to downtown for events, far enough that parking is free and the highway is the only thing you hear." } },
-    { "@type": "Question", "name": "Does Syracuse Grand have an airport shuttle?", "acceptedAnswer": { "@type": "Answer", "text": "No. Syracuse Grand does not offer an airport shuttle. The SYR terminal is 4.7 driving miles away. Parking is free during your hotel stay and $5 per day outside your stay." } },
-    { "@type": "Question", "name": "What hotels are near the JMA Wireless Dome?", "acceptedAnswer": { "@type": "Answer", "text": "Hotel Skyler and Sheraton University Hotel are walking distance to the JMA Wireless Dome but charge a significant premium, especially on game weekends. Syracuse Grand is 12 minutes via I-81 South with free parking — the better-value option for most visiting families and alumni." } }
+    {
+      "@type": "Question",
+      "name": "Is Syracuse Grand in Syracuse or Liverpool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Syracuse Grand is at 136 Transistor Pkwy in Liverpool, NY 13088, a suburb just north of the city of Syracuse. Downtown Syracuse (Clinton Square) is about 5 miles away, roughly 11 minutes by car."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far is Syracuse Grand from Syracuse Airport (SYR)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The SYR passenger terminal is 4.7 driving miles away, about 8 to 10 minutes. Syracuse Grand does not run an airport shuttle; taxis and rideshare are available at the terminal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included with a stay at Syracuse Grand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every stay includes free hot breakfast, free parking during your stay, free Wi-Fi, the indoor pool and hot tub, the fitness center and the business center."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far is Syracuse Grand from Destiny USA and downtown Syracuse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Destiny USA is about 4 miles away, roughly 10 minutes. Clinton Square is about 5 miles and 11 minutes, the Oncenter about 6 miles and 12 minutes, and the JMA Wireless Dome about 6.4 miles and 14 minutes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is parking free at Syracuse Grand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Parking is free during your hotel stay. Parking outside your stay, such as leaving a car while you travel, is $5 per day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Syracuse Grand pet-friendly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Dogs under 50 lbs are welcome for $25 per night."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Syracuse Grand hold a group or corporate rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Request a corporate rate or a group room block online or call (315) 701-4400. The hotel also has a 700 sq. ft. meeting room."
+      }
+    }
   ]
 }
 </script>
@@ -87,8 +176,18 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.syracusegrand.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Hotels in Syracuse, NY", "item": "https://www.syracusegrand.com/hotels-syracuse-ny" }
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.syracusegrand.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Hotels in Syracuse, NY",
+      "item": "https://www.syracusegrand.com/hotels-syracuse-ny"
+    }
   ]
 }
 </script>
@@ -102,13 +201,14 @@
 <section class="lp-hero">
   <div class="lp-hero__bg"><img src="./assets/images/exterior.jpg" alt="Syracuse Grand hotel exterior in Liverpool, NY" /></div>
   <div class="container lp-hero__content">
-    <p class="eyebrow">Hotels in Syracuse, NY · Liverpool · I-81 + I-90</p>
-    <h1 class="serif">Looking for <em>hotels in Syracuse, NY</em>?</h1>
-    <p class="lead">Skip the search. Syracuse Grand is sixty-one rooms in Liverpool, just minutes from the airport, Destiny USA, the SU campus, Micron Clay, and the NYS Fairgrounds — with free hot breakfast, free parking, and indoor pool included on every stay.</p>
+    <p class="eyebrow">Liverpool, NY · Just north of Syracuse</p>
+    <h1 class="serif">A Syracuse, NY hotel <em>in Liverpool</em>, with breakfast and parking included</h1>
+    <p class="lead">Syracuse Grand is a 61-room hotel at 136 Transistor Pkwy in Liverpool. Free hot breakfast, free parking, an indoor pool and hot tub, and a 4.7-mile drive to Syracuse Airport. Destiny USA is about 10 minutes away and downtown Syracuse about 11.</p>
     <div class="lp-hero__cta">
       <a class="btn btn--gold" data-booking href="#">Check rates &amp; book</a>
       <a class="btn btn--ghost-light" href="tel:+13157014400">Call (315) 701-4400</a>
     </div>
+    <p style="margin-top:16px;"><a href="/#corporate-rate" style="color:#fff;text-decoration:underline;">Booking for a company or group? Request a rate</a></p>
   </div>
 </section>
 
@@ -116,110 +216,67 @@
 <section class="section">
   <div class="container">
     <div class="lp-key">
-      <div class="lp-key__item"><span class="num">61</span><span class="label">renovated rooms</span></div>
-      <div class="lp-key__item"><span class="num">Pet-friendly</span><span class="label">dogs under 50 lbs welcome</span></div>
-      <div class="lp-key__item"><span class="num">$0</span><span class="label">parking · WiFi · breakfast</span></div>
+      <div class="lp-key__item"><span class="num">Free</span><span class="label">hot breakfast daily</span></div>
+      <div class="lp-key__item"><span class="num">Free</span><span class="label">parking during your stay</span></div>
+      <div class="lp-key__item"><span class="num">Pool</span><span class="label">indoor pool &amp; hot tub</span></div>
       <div class="lp-key__item"><span class="num">4.7 mi</span><span class="label">to the SYR terminal</span></div>
-      <div class="lp-key__item"><span class="num">24/7</span><span class="label">front desk</span></div>
+      <div class="lp-key__item"><span class="num">61</span><span class="label">rooms &amp; suites</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================ WHY BOOK ================ -->
+<section class="section section--soft" style="padding-top: 0;">
+  <div class="container">
+    <div style="max-width: 760px; margin-bottom: 36px;">
+      <p class="eyebrow">Why guests book Syracuse Grand</p>
+      <h2 class="serif" style="margin-top: 12px;">Six reasons to stay with us in Liverpool.</h2>
+    </div>
+    <div class="poi-grid">
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/breakfast.jpg" alt="Free hot breakfast at Syracuse Grand" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Included</span><h3>Free hot breakfast</h3><p>Eggs, breakfast meats, oatmeal, fresh waffles, fruit, yogurt and coffee every morning.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/exterior.jpg" alt="Free parking at Syracuse Grand" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Included</span><h3>Free parking</h3><p>Free on-site parking during your stay, with room for cars, SUVs and work trucks.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/pool.jpg" alt="Indoor pool and hot tub" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Year-round</span><h3>Indoor pool &amp; hot tub</h3><p>A heated indoor pool and hot tub, open all year, plus a fitness center and business center.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/exterior.jpg" alt="Hotel near Syracuse Hancock International Airport" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Airport · 4.7 mi</span><h3>Easy airport access</h3><p>About 8 to 10 minutes to the SYR terminal without tolls. Good for early flights and late arrivals.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/destiny-usa.jpg" alt="Destiny USA near Syracuse Grand" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Destiny USA · ~4 mi</span><h3>Close to Destiny USA</h3><p>Shopping, dining and entertainment about 10 minutes away.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/civic-center.jpg" alt="Downtown Syracuse" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Downtown · ~5 mi</span><h3>Quick drive downtown</h3><p>About 11 minutes to Clinton Square and 12 to the Oncenter, then back to free parking at the hotel.</p></div></article>
+    </div>
+    <div style="text-align:center;margin-top:36px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+      <a class="btn btn--gold" data-booking href="#">Check rates &amp; book</a>
+      <a class="btn btn--ghost" href="/rooms">See rooms</a>
     </div>
   </div>
 </section>
 
 <!-- ================ INTRO ================ -->
-<section class="section section--soft" style="padding-top: 0;">
+<section class="section">
   <div class="container">
     <div class="grid grid-2">
       <div>
-        <p class="eyebrow">The smarter Syracuse stay</p>
-        <h2 class="serif" style="margin-top: 16px;">One hotel. Every reason you're in town.</h2>
+        <p class="eyebrow">Where we are</p>
+        <h2 class="serif" style="margin-top: 16px;">In Liverpool, a short drive from the rest of Syracuse.</h2>
       </div>
       <div class="lp-prose">
-        <p>Syracuse runs on a half-dozen reasons people visit — a Syracuse University game, an Upstate Medical appointment, a concert at Empower FCU Amphitheater, a contractor stretch on the Micron build, the State Fair, a wedding at the Oncenter, a long weekend at Destiny USA. The Syracuse Grand sits at 136 Transistor Pkwy in Liverpool — six miles north of downtown, five from the airport, on the right side of I-81 and I-90 for everything you came for.</p>
-        <p>Sixty-one renovated rooms (king, two-queen, and suite layouts), free hot breakfast every morning, indoor pool and hot tub open year-round, free self-parking, free Wi-Fi, 24-hour fitness center, business center, and a 700 sq. ft. meeting room. We're an <a href="https://nysfair.ny.gov/your-visit/plan-your-trip/hotels/" target="_blank" rel="noopener" style="color:var(--gold-deep);font-weight:600;">official NYS Fair Hotel Partner</a>, we welcome dogs under 50 lbs, and we're used to late arrivals after games and concerts.</p>
-        <p>Book direct at <a href="tel:+13157014400" style="color:var(--gold-deep);font-weight:600;">(315) 701-4400</a> for our best rate — same room, no booking fees, easier changes if your plans shift.</p>
+        <p>Syracuse Grand is at 136 Transistor Pkwy in Liverpool, NY 13088, just north of the city of Syracuse near Electronics Parkway. You get quick access to Syracuse Hancock International Airport, Destiny USA, downtown Syracuse, Syracuse University and the NYS Fairgrounds, with free parking back at the hotel.</p>
+        <p>Choose from king rooms, two-queen rooms, king suites and king jacuzzi suites. Dogs under 50 lbs are welcome for $25 per night. We are an <a href="https://nysfair.ny.gov/your-visit/plan-your-trip/hotels/" target="_blank" rel="noopener" style="color:var(--gold-deep);font-weight:600;">official NYS Fair Hotel Partner</a>, and the 700 sq. ft. meeting room works for training days, team meetings and small gatherings.</p>
+        <p>Book direct online or call <a href="tel:+13157014400" style="color:var(--gold-deep);font-weight:600;">(315) 701-4400</a>. Traveling for work or with a group? <a href="/#corporate-rate" style="color:var(--gold-deep);font-weight:600;">Request a corporate rate</a> or <a href="/groups" style="color:var(--gold-deep);font-weight:600;">ask about a room block</a>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================ HUB: WHY YOU'RE IN SYRACUSE ================ -->
-<section class="section">
-  <div class="container">
-    <div style="max-width: 760px; margin-bottom: 36px;">
-      <p class="eyebrow">Why you're in Syracuse</p>
-      <h2 class="serif" style="margin-top: 12px;">Pick the page that matches your trip.</h2>
-      <p class="lead" style="margin-top: 18px;">We've written a focused guide for each of the reasons people stay with us. Each one has driving directions, distance, what to do nearby, and tips for the busy dates.</p>
-    </div>
-    <div class="poi-grid">
-
-      <a class="poi-card" href="/hotels-near-syracuse-airport" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/exterior.jpg" alt="Hotels near Syracuse Hancock International Airport (SYR)" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">Airport · 4.7 mi</span><h3>Hotels near Syracuse Airport (SYR)</h3><p>Seven minutes to the terminal. Late-night arrivals welcome, free 24-hour parking option for early flights.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-near-destiny-usa" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/destiny-usa.jpg" alt="Hotels near Destiny USA" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">Destiny · 5 mi</span><h3>Hotels near Destiny USA</h3><p>The largest mall in NY, eight minutes south. Family rooms, indoor pool, free breakfast — built for kids.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-near-syracuse-university" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/syracuse-university.jpg" alt="Hotels near Syracuse University" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">SU Campus · 6 mi</span><h3>Hotels near Syracuse University</h3><p>Twelve minutes to the JMA Wireless Dome. Better value than downtown for parents weekend, games, and graduation.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-near-jma-wireless-dome" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/oncenter-arena.jpg" alt="Hotels near JMA Wireless Dome" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">JMA Dome · 7 mi</span><h3>Hotels near JMA Wireless Dome</h3><p>Football, basketball, lacrosse, concerts. Free game-day parking back at the hotel — no $40 garage.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-near-empower-amphitheater" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/empower-amphitheater.jpg" alt="Hotels near Empower FCU Amphitheater" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">Concerts · 6 mi</span><h3>Hotels near Empower FCU Amphitheater</h3><p>Closest non-fairgrounds hotel to the lakefront amphitheater. 2026 season includes Kid Cudi, Megadeth, Travis Scott.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-near-nys-fairgrounds" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/state-fair.jpg" alt="Hotels near NYS Fairgrounds" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">NYS Fair · 7 mi</span><h3>Hotels near NYS Fairgrounds</h3><p>Official NYS Fair Hotel Partner. Sixteen-minute drive, August 26 – Labor Day September 7, 2026.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-near-upstate-medical" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/civic-center.jpg" alt="Hotels near Upstate Medical University Hospital" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">Hospital · 4 mi</span><h3>Hotels near Upstate Medical</h3><p>For long hospital stays, surgery support, and family caregivers. Quiet rooms, free breakfast, free parking.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-near-micron-clay-ny" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/micron.jpg" alt="Hotels near Micron Clay, NY" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">Micron · 6 mi</span><h3>Hotels near Micron Clay, NY</h3><p>The closest full-service hotel to the megafab. Built for contractors, corporate teams, and per-diem stays.</p></div>
-      </a>
-
-      <a class="poi-card" href="/hotels-cicero-ny" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/onondaga-lake.jpg" alt="Hotels in Cicero, NY" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">Cicero · 5 mi</span><h3>Hotels in Cicero, NY</h3><p>Closer than Cicero hotels to most of what you're here for. Same exit off I-81, better amenities.</p></div>
-      </a>
-
-      <a class="poi-card" href="/pet-friendly-hotels-syracuse" style="text-decoration:none;color:inherit;display:block;">
-        <div class="poi-card__media"><img src="./assets/images/onondaga-lake.jpg" alt="Pet-friendly hotels in Syracuse" loading="lazy" /></div>
-        <div class="poi-card__body"><span class="poi-card__tag">Pets · &lt;50 lb</span><h3>Pet-friendly hotels in Syracuse</h3><p>$25/night, no max-stay. Walk to grass in 4 minutes, drive to Onondaga Lake Park dog-friendly trails.</p></div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================ AMENITIES ================ -->
+<!-- ================ AIRPORT DIRECTIONS ================ -->
 <section class="section section--soft">
   <div class="container">
-    <div style="max-width: 760px; margin-bottom: 36px;">
-      <p class="eyebrow">Included with every stay</p>
-      <h2 class="serif" style="margin-top: 12px;">What other Syracuse hotels charge for, we don't.</h2>
+    <div style="max-width: 760px; margin-bottom: 28px;">
+      <p class="eyebrow">Syracuse Airport (SYR)</p>
+      <h2 class="serif" style="margin-top: 12px;">4.7 miles to the terminal, about 8 to 10 minutes.</h2>
     </div>
-    <div class="poi-grid">
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/breakfast.jpg" alt="Free hot breakfast" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Free</span><h3>Hot breakfast every morning</h3><p>Eggs, breakfast meats, oatmeal, fresh waffles, fruit, yogurt, coffee. Not a coffee-and-pastry counter.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/exterior.jpg" alt="Free self-parking" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Free</span><h3>Self-parking</h3><p>Big lot, well-lit, no garage fees. Downtown Syracuse hotels charge $20–40 per night.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/pool.jpg" alt="Indoor pool and hot tub" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Year-round</span><h3>Indoor pool &amp; hot tub</h3><p>Open every day. The pool is heated and the hot tub is the real thing.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/fitness.jpg" alt="24-hour fitness center" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">24/7</span><h3>Fitness center</h3><p>Cardio and free weights, open all night for shift workers and red-eye travelers.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/business-center.jpg" alt="Business center" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Free</span><h3>Business center</h3><p>Print boarding passes, work between meetings, send a contract. Free for guests.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/meeting-room.jpg" alt="Meeting and banquet space" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Groups</span><h3>Meeting &amp; banquet space</h3><p>700 sq. ft. for rehearsal dinners, team gatherings, training days, small corporate events.</p></div></article>
+    <div class="lp-prose">
+      <h3>From the airport to the hotel</h3>
+      <p>Leave SYR on Colonel Eileen Collins Blvd and follow signs for I-81 South / Syracuse. This stretch is now Business Loop 81, and some signs may still say I-81. Take the 7th North Street exit and head west, turn right on Electronics Parkway, then left on Transistor Parkway to 136 Transistor Pkwy.</p>
+      <h3>From the hotel to the airport</h3>
+      <p>Take Transistor Parkway to Electronics Parkway and turn right, then turn left on 7th North Street. Take Business Loop 81 North toward Watertown, exit for Syracuse Airport and follow Colonel Eileen Collins Blvd to the terminal.</p>
+      <p>The hotel does not run an airport shuttle. Parking is free during your stay and $5 per day outside your stay. <a href="/hotels-near-syracuse-airport" style="color:var(--gold-deep);font-weight:600;">More airport stay details →</a></p>
     </div>
   </div>
 </section>
@@ -232,10 +289,10 @@
       <h2 class="serif" style="margin-top: 12px;">Sixty-one rooms across four floor plans.</h2>
     </div>
     <div class="poi-grid">
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-king.jpg" alt="King room" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Most popular</span><h3>King room</h3><p>One king bed, work desk, mini-fridge, microwave. Great for solo travelers and couples.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-two-queen.jpg" alt="Two-queen room" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Family</span><h3>Two-queen room</h3><p>Two queen beds, room for four, sofa or chair seating. Built for parents-and-kids weekends.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-king-suite.jpg" alt="King suite" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Suite</span><h3>King suite</h3><p>Separate sitting area with a couch — extra space for long stays, contractors, and small groups.</p></div></article>
-      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-king-jacuzzi.jpg" alt="King jacuzzi suite" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Anniversary</span><h3>King jacuzzi suite</h3><p>King bed plus an in-room jacuzzi. The room couples book for a long weekend.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-king.jpg" alt="King room" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Most popular</span><h3>King room</h3><p>One king bed, work desk, mini-fridge and microwave. Great for solo travelers and couples.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-two-queen.jpg" alt="Two-queen room" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Family</span><h3>Two-queen room</h3><p>Two queen beds and room for four. Built for family weekends.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-king-suite.jpg" alt="King suite" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Suite</span><h3>King suite</h3><p>A separate sitting area with a couch, with extra space for longer stays.</p></div></article>
+      <article class="poi-card"><div class="poi-card__media"><img src="./assets/images/room-king-jacuzzi.jpg" alt="King jacuzzi suite" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Couples</span><h3>King jacuzzi suite</h3><p>A king bed plus an in-room jacuzzi for a weekend away.</p></div></article>
     </div>
     <div style="text-align: center; margin-top: 36px;">
       <a class="btn btn--ghost" href="/rooms">See all rooms &amp; rates</a>
@@ -248,48 +305,69 @@
   <div class="container">
     <div style="max-width: 760px; margin-bottom: 36px;">
       <p class="eyebrow">Drive times</p>
-      <h2 class="serif" style="margin-top: 12px;">From Syracuse Grand to anywhere you'd want to be.</h2>
+      <h2 class="serif" style="margin-top: 12px;">Typical drives from 136 Transistor Pkwy, Liverpool.</h2>
     </div>
     <div class="lp-prose">
       <ul>
-        <li><strong>Syracuse Hancock International Airport (SYR) terminal:</strong> 4.7 driving miles · ~7 minutes</li>
-        <li><strong>Destiny USA mall:</strong> 5 miles · ~8 minutes</li>
-        <li><strong>Downtown Syracuse / Oncenter / Landmark Theatre:</strong> 6 miles · ~10 minutes</li>
-        <li><strong>Syracuse University &amp; JMA Wireless Dome:</strong> 6–7 miles · ~12 minutes</li>
-        <li><strong>Upstate Medical University Hospital:</strong> 4 miles · ~9 minutes</li>
-        <li><strong>NYS Fairgrounds:</strong> 7 miles · ~16 minutes</li>
-        <li><strong>Empower FCU Amphitheater:</strong> 6 miles · ~12 minutes</li>
-        <li><strong>Micron Clay megafab site:</strong> 6 miles · ~12 minutes</li>
-        <li><strong>Onondaga Lake Park:</strong> 2 miles · ~5 minutes</li>
-        <li><strong>Cicero, NY:</strong> 5 miles · ~9 minutes</li>
-        <li><strong>Turning Stone Resort &amp; Casino:</strong> 30 miles · ~35 minutes</li>
+        <li><strong>Syracuse Hancock International Airport (SYR) terminal:</strong> 4.7 driving miles · about 8–10 minutes</li>
+        <li><strong>Onondaga Lake Park:</strong> about 2 miles · ~7 minutes</li>
+        <li><strong>Destiny USA:</strong> about 4 miles · ~10 minutes</li>
+        <li><strong>Downtown Syracuse (Clinton Square):</strong> about 5 miles · ~11 minutes</li>
+        <li><strong>Oncenter:</strong> about 6 miles · ~12 minutes</li>
+        <li><strong>Upstate University Hospital:</strong> about 6 miles · ~13 minutes</li>
+        <li><strong>Syracuse University &amp; JMA Wireless Dome:</strong> about 6.5 miles · ~14–15 minutes</li>
+        <li><strong>NYS Fairgrounds:</strong> about 7–8 miles · ~17 minutes</li>
+        <li><strong>Micron site, 5171 Route 31, Clay:</strong> about 8 miles · ~16 minutes</li>
       </ul>
+      <p style="font-size:.9em;opacity:.8;">Times are typical Google Maps estimates and change with traffic and construction.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================ TRIP GUIDES ================ -->
+<section class="section">
+  <div class="container">
+    <div style="max-width: 760px; margin-bottom: 36px;">
+      <p class="eyebrow">Plan your trip</p>
+      <h2 class="serif" style="margin-top: 12px;">Guides for the reason you're in Syracuse.</h2>
+    </div>
+    <div class="poi-grid">
+      <a class="poi-card" href="/hotels-near-syracuse-airport" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/exterior.jpg" alt="Hotels near Syracuse Airport" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Airport · 4.7 mi</span><h3>Hotels near Syracuse Airport</h3><p>About 8 to 10 minutes to the terminal, with toll-free directions.</p></div></a>
+      <a class="poi-card" href="/hotels-near-destiny-usa" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/destiny-usa.jpg" alt="Hotels near Destiny USA" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Destiny USA</span><h3>Hotels near Destiny USA</h3><p>Family rooms, the indoor pool and free breakfast after a day at the mall.</p></div></a>
+      <a class="poi-card" href="/hotels-near-syracuse-university" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/syracuse-university.jpg" alt="Hotels near Syracuse University" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">SU Campus</span><h3>Hotels near Syracuse University</h3><p>For games, family weekends and graduation.</p></div></a>
+      <a class="poi-card" href="/hotels-near-jma-wireless-dome" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/oncenter-arena.jpg" alt="Hotels near JMA Wireless Dome" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">JMA Dome</span><h3>Hotels near JMA Wireless Dome</h3><p>Football, basketball, lacrosse and concerts.</p></div></a>
+      <a class="poi-card" href="/hotels-near-empower-amphitheater" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/empower-amphitheater.jpg" alt="Hotels near Empower FCU Amphitheater" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Concerts</span><h3>Hotels near Empower FCU Amphitheater</h3><p>Lakefront concerts with a quiet room afterward.</p></div></a>
+      <a class="poi-card" href="/hotels-near-nys-fairgrounds" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/state-fair.jpg" alt="Hotels near NYS Fairgrounds" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">NYS Fair</span><h3>Hotels near NYS Fairgrounds</h3><p>Official NYS Fair Hotel Partner.</p></div></a>
+      <a class="poi-card" href="/hotels-near-upstate-medical" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/civic-center.jpg" alt="Hotels near Upstate Medical University Hospital" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Hospital</span><h3>Hotels near Upstate Medical</h3><p>For hospital visits, surgery support and family caregivers.</p></div></a>
+      <a class="poi-card" href="/hotels-near-micron-clay-ny" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/micron.jpg" alt="Hotels near Micron in Clay, NY" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Micron · Clay</span><h3>Hotels near Micron in Clay</h3><p>For contractors, corporate teams and per-diem stays.</p></div></a>
+      <a class="poi-card" href="/groups" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/meeting-room.jpg" alt="Group room blocks at Syracuse Grand" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Groups</span><h3>Group room blocks</h3><p>Teams, weddings, reunions and work crews. Ask for a quote.</p></div></a>
+      <a class="poi-card" href="/pet-friendly-hotels-syracuse" style="text-decoration:none;color:inherit;display:block;"><div class="poi-card__media"><img src="./assets/images/onondaga-lake.jpg" alt="Pet-friendly hotel in Syracuse" loading="lazy" /></div><div class="poi-card__body"><span class="poi-card__tag">Pets · under 50 lb</span><h3>Pet-friendly hotel in Syracuse</h3><p>Dogs under 50 lbs welcome for $25 per night.</p></div></a>
     </div>
   </div>
 </section>
 
 <!-- ================ FAQ ================ -->
-<section class="section">
+<section class="section section--soft">
   <div class="container">
     <div style="max-width: 760px; margin-bottom: 28px;">
       <p class="eyebrow">FAQ</p>
-      <h2 class="serif" style="margin-top: 12px;">Common questions about staying in Syracuse, NY.</h2>
+      <h2 class="serif" style="margin-top: 12px;">Questions about staying near Syracuse, NY.</h2>
     </div>
     <div class="lp-prose">
-      <h3>What are the best hotels in Syracuse, NY?</h3>
-      <p>Syracuse Grand in Liverpool is one of the best-value hotels in the Syracuse, NY metro — 61 renovated rooms, free hot breakfast, free parking, indoor pool and hot tub, and a 24/7 front desk, with quick access to Syracuse Hancock International Airport (SYR), Destiny USA, Syracuse University, the NYS Fairgrounds, and the Micron Clay megafab.</p>
-      <h3>Where should I stay in Syracuse, NY?</h3>
-      <p>Liverpool, NY (just north of Syracuse) is the most convenient base for visitors. You're 4.7 driving miles from the Syracuse Hancock International Airport (SYR) passenger terminal, 4 miles from Destiny USA, 6 miles from Syracuse University and the JMA Dome, 7 miles from the NYS Fairgrounds, and 6 miles from the Micron Clay site — without paying downtown parking rates.</p>
-      <h3>Are there pet-friendly hotels in Syracuse, NY?</h3>
-      <p>Yes. Syracuse Grand welcomes dogs under 50 lbs for $25 per night with no maximum stay. We're a 4-minute walk from a grass area and a short drive from Onondaga Lake Park. <a href="/pet-friendly-hotels-syracuse" style="color:var(--gold-deep);font-weight:600;">See our full pet policy →</a></p>
-      <h3>What is the cheapest hotel in Syracuse, NY with free breakfast?</h3>
-      <p>Syracuse Grand offers free hot breakfast, free parking, and free WiFi included in every rate — typically $20–60 less per night than comparable downtown hotels with paid amenities. Book direct at syracusegrand.com or call <a href="tel:+13157014400" style="color:var(--gold-deep);font-weight:600;">(315) 701-4400</a> for the best rate.</p>
-      <h3>How far is Syracuse Grand from downtown Syracuse?</h3>
-      <p>About 6 miles, or 10–12 minutes via I-81 South. We're at 136 Transistor Pkwy in Liverpool — close enough to downtown for events, far enough that parking is free and the highway is the only thing you hear.</p>
-      <h3>Does Syracuse Grand have an airport shuttle?</h3>
-      <p>No. Syracuse Grand does not offer an airport shuttle. The SYR terminal is 4.7 driving miles away. Parking is free during your hotel stay and $5 per day outside your stay.</p>
-      <h3>What hotels are near the JMA Wireless Dome?</h3>
-      <p>Hotel Skyler and Sheraton University Hotel are walking distance to the JMA Wireless Dome but charge a significant premium, especially on game weekends. Syracuse Grand is 12 minutes via I-81 South with free parking — the better-value option for most visiting families and alumni. <a href="/hotels-near-jma-wireless-dome" style="color:var(--gold-deep);font-weight:600;">See JMA Dome page →</a></p>
+      <h3>Is Syracuse Grand in Syracuse or Liverpool?</h3>
+      <p>Syracuse Grand is at 136 Transistor Pkwy in Liverpool, NY 13088, a suburb just north of the city of Syracuse. Downtown Syracuse (Clinton Square) is about 5 miles away, roughly 11 minutes by car.</p>
+      <h3>How far is Syracuse Grand from Syracuse Airport (SYR)?</h3>
+      <p>The SYR passenger terminal is 4.7 driving miles away, about 8 to 10 minutes. Syracuse Grand does not run an airport shuttle; taxis and rideshare are available at the terminal.</p>
+      <h3>What is included with a stay at Syracuse Grand?</h3>
+      <p>Every stay includes free hot breakfast, free parking during your stay, free Wi-Fi, the indoor pool and hot tub, the fitness center and the business center.</p>
+      <h3>How far is Syracuse Grand from Destiny USA and downtown Syracuse?</h3>
+      <p>Destiny USA is about 4 miles away, roughly 10 minutes. Clinton Square is about 5 miles and 11 minutes, the Oncenter about 6 miles and 12 minutes, and the JMA Wireless Dome about 6.4 miles and 14 minutes.</p>
+      <h3>Is parking free at Syracuse Grand?</h3>
+      <p>Yes. Parking is free during your hotel stay. Parking outside your stay, such as leaving a car while you travel, is $5 per day.</p>
+      <h3>Is Syracuse Grand pet-friendly?</h3>
+      <p>Yes. Dogs under 50 lbs are welcome for $25 per night.</p>
+      <h3>Can Syracuse Grand hold a group or corporate rate?</h3>
+      <p>Yes. <a href="/#corporate-rate" style="color:var(--gold-deep);font-weight:600;">Request a corporate rate</a> or a <a href="/groups" style="color:var(--gold-deep);font-weight:600;">group room block</a> online or call <a href="tel:+13157014400" style="color:var(--gold-deep);font-weight:600;">(315) 701-4400</a>. The hotel also has a 700 sq. ft. meeting room.</p>
     </div>
   </div>
 </section>
@@ -297,11 +375,12 @@
 <!-- ================ CTA ================ -->
 <section class="section section--navy">
   <div class="container" style="text-align: center; max-width: 760px; margin: 0 auto;">
-    <p class="eyebrow" style="color: var(--gold-bright);">Whatever brings you to Syracuse</p>
-    <h2 class="serif" style="margin-top: 14px;">Book direct. Save money. Skip the search.</h2>
-    <p style="margin: 22px auto 30px; max-width: 60ch; color: rgba(255,255,255,.85); line-height: 1.7;">Sixty-one rooms, free hot breakfast, free parking, indoor pool and hot tub. We're built for the way people actually visit Syracuse.</p>
+    <p class="eyebrow" style="color: var(--gold-bright);">Syracuse Grand · Liverpool, NY</p>
+    <h2 class="serif" style="margin-top: 14px;">Book direct for your Syracuse stay.</h2>
+    <p style="margin: 22px auto 30px; max-width: 60ch; color: rgba(255,255,255,.85); line-height: 1.7;">Free hot breakfast, free parking, an indoor pool and hot tub, and 4.7 miles to the airport.</p>
     <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
       <a class="btn btn--gold" data-booking href="#">Check rates &amp; book</a>
+      <a class="btn btn--ghost-light" style="border-color: rgba(255,255,255,.4); color: #fff;" href="/#corporate-rate">Request a corporate or group rate</a>
       <a class="btn btn--ghost-light" style="border-color: rgba(255,255,255,.4); color: #fff;" href="tel:+13157014400">Call (315) 701-4400</a>
     </div>
   </div>
