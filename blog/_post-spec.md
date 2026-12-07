@@ -19,7 +19,7 @@
   - Indoor heated pool + hot tub
   - 24/7 front desk, 24-hour fitness center
   - Pet-friendly: dogs under 50 lbs, $25/night
-  - 4.7 driving miles from the Syracuse Hancock International Airport (SYR) passenger terminal
+  - about 5 miles from the Syracuse Hancock International Airport (SYR) passenger terminal
   - 4-7 miles from Destiny USA, Syracuse University, NYS Fairgrounds, Upstate Medical
   - 6 miles from Micron Clay site
   - Right next door to Lockheed Martin Electronics Park (497 Electronics Pkwy, walking distance, same 13088 zip)
