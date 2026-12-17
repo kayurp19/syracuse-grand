@@ -29,6 +29,15 @@ const ROOT = __dirname;
 app.disable('x-powered-by');
 app.set('trust proxy', 1);
 
+/* ---------- Send bare syracusegrand.com to www (one canonical host) ---------- */
+app.use((req, res, next) => {
+  const host = (req.headers.host || '').toLowerCase().split(':')[0];
+  if (host === 'syracusegrand.com' && (req.method === 'GET' || req.method === 'HEAD')) {
+    return res.redirect(301, 'https://www.syracusegrand.com' + req.originalUrl);
+  }
+  next();
+});
+
 /* ---------- Security & cache headers (parity with old Caddyfile) ---------- */
 app.use((req, res, next) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
