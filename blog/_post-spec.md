@@ -24,7 +24,7 @@
   - 6 miles from Micron Clay site
   - Right next door to Lockheed Martin Electronics Park (497 Electronics Pkwy, walking distance, same 13088 zip)
   - 4 miles to Empower FCU Amphitheater at Lakeview
-  - Official NYS Fair Hotel Partner
+  - Do not claim Official NYS Fair Hotel Partner (not a sponsor)
   - 1 meeting room, 700 square feet; do not publish a guest limit without confirmation
 - DO NOT mention 3.7 stars, review counts, or any quantitative review claims
 - DO NOT use "Best Western," "Carrier Dome," "St. Joseph's Health Amphitheater," "Empower Federal Credit Union" (full spell-out)
@@ -65,13 +65,13 @@
 - Target queries: "nys fair hotels", "great new york state fair lodging", "nys fairgrounds hotels nearby"
 - Sections:
   - About the Great NYS Fair (13 days, late August through Labor Day, ~one million visitors)
-  - Where to stay (we're an Official NYS Fair Hotel Partner; 7 miles, 12 minutes)
+  - Where to stay (7 miles, 12 minutes; no partner claim)
   - How to get to the fairgrounds (route, $5 parking, Park & Ride options, no traffic-jam gate hours)
   - Don't-miss food (chicken hots, Gianelli sausage, milk-chocolate chip cookies, free 12oz milk at the Dairy Building)
   - The free concert series (Chevy Court + Suburban Park lineups recur — what to expect)
   - Days to skip vs days to go (weekday tip vs weekend warning)
   - Stay with us (CTA)
-- Internal links: `/hotels-near-nys-fairgrounds`, `/local-area`, `/packages`, mention Official NYS Fair Hotel Partner status with link to nysfair.ny.gov hotel partners page
+- Internal links: `/hotels-near-nys-fairgrounds`, `/local-area`, `/packages`
 
 ### Post 3: Micron Contractor's Guide to Liverpool
 - Filename: `blog/micron-contractor-stay-guide.html`
