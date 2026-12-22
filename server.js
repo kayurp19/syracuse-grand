@@ -216,6 +216,24 @@ app.get('/api/smtp-verify', async (req, res) => {
   }
 });
 
+/* ---------- Sales inquiries -> SUN Portal CRM ----------
+   Group, wedding, meetings and corporate inquiries become leads in the
+   portal's Sales CRM (general questions are skipped there). Needs
+   PORTAL_LEAD_KEY. Never blocks or fails the form. */
+function sendToPortal(q) {
+  const key = process.env.PORTAL_LEAD_KEY;
+  if (!key) return;
+  const url = (process.env.PORTAL_URL || 'https://portal.sundhm.com') + '/api/public/website-lead';
+  fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-Website-Key': key },
+    body: JSON.stringify({ site: 'syracusegrand.com', ...q }),
+    signal: AbortSignal.timeout(15000),
+  })
+    .then(async (r) => console.log(`[portal-lead] ${q.ref} -> ${r.status} ${(await r.text()).slice(0, 120)}`))
+    .catch((e) => console.error(`[portal-lead] ${q.ref} failed: ${e && e.message}`));
+}
+
 /* ---------- POST /api/contact ---------- */
 app.post('/api/contact', rateLimit, async (req, res) => {
   try {
@@ -264,6 +282,13 @@ app.post('/api/contact', rateLimit, async (req, res) => {
     if (!message || message.length < 5) {
       return res.status(400).json({ ok: false, error: 'Please include a short message.' });
     }
+
+    sendToPortal({
+      ref: require('crypto').createHash('sha1').update([email, subject, message, new Date().toISOString().slice(0, 13)].join('|')).digest('hex').slice(0, 16),
+      name, email, phone, topic: subject, message,
+      company: corporate ? clean(body.company, 150) : '', checkin, checkout, guests,
+      rooms: corporate ? String(Number(body.rooms) || '') : '',
+    });
 
     if (!usingResendApi()) {
       const transporter = getTransporter();
