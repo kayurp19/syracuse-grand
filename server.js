@@ -79,7 +79,8 @@ async function sendViaResend({ from, to, replyTo, subject, text, html }) {
 
   const payload = {
     from,
-    to: Array.isArray(to) ? to : [to],
+    // SMTP_TO may hold several addresses ("a@x.com, b@y.com"); Resend needs them as a list.
+    to: (Array.isArray(to) ? to : [to]).flatMap((t) => String(t).split(/[,;]/)).map((t) => t.trim()).filter(Boolean),
     subject,
     text,
     html,
