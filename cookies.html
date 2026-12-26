@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<script src="./consent-init.js?v=20261028a"></script>
+<script src="./consent-init.js?v=20261226a"></script>
 <!-- Optional analytics is loaded only by consent-init.js after opt-in. -->
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Cookie Policy · Syracuse Grand</title>
@@ -10,9 +10,7 @@
 <link rel="canonical" href="https://www.syracusegrand.com/cookies" />
 <meta name="robots" content="index,follow" />
 <link rel="icon" href="./assets/images/logo-mark.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/fonts/site-v1.css" />
 <link rel="stylesheet" href="./style.css?v=20261130a" />
 <link rel="stylesheet" href="./consent.css?v=20261028a" />
 </head>
@@ -24,7 +22,7 @@
   <div class="container">
     <p class="eyebrow gold" style="color:#d9b46a;">Legal</p>
     <h1 class="serif">Cookie Policy</h1>
-    <p>Last updated: October 28, 2026</p>
+    <p>Last updated: December 26, 2026</p>
   </div>
 </section>
 
@@ -53,6 +51,7 @@
     <li><code>sg_cookie_consent</code>: your current categories, action, receipt ID, timestamp, policy version and expiry; kept in browser local storage for up to 180 days.</li>
     <li><code>sg_cookie_consent_history</code>: up to 20 unexpired consent receipts, stored only in this browser.</li>
     <li><code>sg_banner_dismissed</code>: remembers dismissal of the hotel notice for the browser session.</li>
+    <li>Private owner sign-in only: <code>__Host-sgchallenge</code> links a verification request to the browser for up to 10 minutes. <code>__Host-sgowner</code> keeps the owner signed in for up to 8 hours or until sign-out.</li>
   </ul>
 
   <h3>2. Functional</h3>
@@ -72,7 +71,7 @@
   <p>We use a basic opt-in implementation with Google Consent Mode v2. Consent defaults are set in the page head. The Google Analytics library is not loaded and no Analytics requests are sent until you allow Analytics. Rejecting, dismissing the notice, or leaving it unanswered keeps Analytics off. Withdrawing Analytics consent clears accessible first-party Analytics cookies and reloads the page to stop the previously loaded library. This does not undo data already sent while consent was active.</p>
 
   <h2>Other services and external links</h2>
-  <p>Google Fonts supplies the site's typefaces and receives the network information needed to deliver font files; it is not loaded as an analytics tag. Railway hosts the website. Contact inquiries go through our website server to the hotel's configured email-delivery service (Resend when enabled, or its SMTP provider). Booking links open Vertical Booking on a separate website. These services are described in our <a href="/privacy#website-services">Privacy Policy service inventory</a>; this Site's controls do not manage cookies on external booking, maps or social-media websites.</p>
+  <p>Railway hosts the website and its fonts. Inquiry forms use our email provider and, when enabled, SUN Portal for sales follow-up. Booking links open Vertical Booking on a separate website. See the <a href="/privacy#website-services">Privacy Policy service inventory</a>. These controls do not manage cookies on external booking, maps or social-media websites.</p>
 
   <h2>How long cookies last</h2>
   <p>Your choice expires after 180 days. We ask again if it expires, if you clear browser storage, or if the consent-policy version changes. Expired receipts are excluded when records are read or updated. You can reopen <a href="#" data-cookie-settings>Cookie Settings</a> to see the current timestamp and download the current receipt and available history. This is a browser-local record, not a central or independently verified consent audit log. Clearing browser storage removes it; if storage is unavailable, your choice applies only to the current page.</p>
@@ -87,8 +86,8 @@
 </section>
 
 <div data-include="footer"></div>
-<script src="./includes.js?v=20261028a"></script>
-<script src="./cookies.js?v=20261028a"></script>
+<script src="./includes.js?v=20261226a"></script>
+<script src="./cookies.js?v=20261226a"></script>
 <script src="./app.js?v=20260509k"></script>
 <script>document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());</script>
 </body>

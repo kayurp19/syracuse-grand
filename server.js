@@ -41,7 +41,7 @@ app.use((req, res, next) => {
 /* ---------- Security & cache headers (parity with old Caddyfile) ---------- */
 app.use((req, res, next) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
-  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('Referrer-Policy', 'strict-origin');
   res.setHeader('X-Frame-Options', 'SAMEORIGIN');
   res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   next();
@@ -52,6 +52,12 @@ app.use('/api', express.json({ limit: '32kb' }));
 
 /* ---------- Tiny in-memory rate limit (per-IP, sliding window) ---------- */
 const RATE = { windowMs: 10 * 60 * 1000, max: 5, hits: new Map() };
+setInterval(() => {
+  const cutoff = Date.now() - RATE.windowMs;
+  for (const [ip, times] of RATE.hits) {
+    if (times[times.length - 1] <= cutoff) RATE.hits.delete(ip);
+  }
+}, 60000).unref();
 function rateLimit(req, res, next) {
   const ip = (req.ip || req.headers['x-forwarded-for'] || 'unknown').toString().split(',')[0].trim();
   const now = Date.now();
@@ -231,8 +237,8 @@ function sendToPortal(q) {
     body: JSON.stringify({ site: 'syracusegrand.com', ...q }),
     signal: AbortSignal.timeout(15000),
   })
-    .then(async (r) => console.log(`[portal-lead] ${q.ref} -> ${r.status} ${(await r.text()).slice(0, 120)}`))
-    .catch((e) => console.error(`[portal-lead] ${q.ref} failed: ${e && e.message}`));
+    .then(r => console.log('[portal-lead] delivery status', r.status))
+    .catch(() => console.error('[portal-lead] delivery failed'));
 }
 
 /* ---------- POST /api/contact ---------- */
@@ -243,14 +249,7 @@ app.post('/api/contact', rateLimit, async (req, res) => {
     // Honeypot — bots fill hidden field. Accept both old & new field names.
     const hpValue = clean(body.sg_hp_token) || clean(body.company_website);
     if (hpValue) {
-      console.warn('contact form honeypot triggered:', {
-        ip: req.ip,
-        userAgent: req.get('user-agent'),
-        sg_hp_token: clean(body.sg_hp_token).slice(0, 60),
-        company_website: clean(body.company_website).slice(0, 60),
-        name: clean(body.name).slice(0, 40),
-        email: clean(body.email).slice(0, 60),
-      });
+      console.warn('contact form honeypot triggered');
       return res.json({ ok: true }); // silent success
     }
 
@@ -301,7 +300,6 @@ app.post('/api/contact', rateLimit, async (req, res) => {
 
     const to = process.env.SMTP_TO || 'sales@syracusegrand.com';
     const from = process.env.SMTP_FROM || `"Syracuse Grand Website" <${process.env.SMTP_USER}>`;
-    const ip = (req.ip || '').toString();
 
     const text = [
       `New inquiry from syracusegrand.com`,
@@ -320,7 +318,6 @@ app.post('/api/contact', rateLimit, async (req, res) => {
       ``,
       `---`,
       `Submitted: ${new Date().toISOString()}`,
-      `IP:        ${ip}`,
     ].filter(Boolean).join('\n');
 
     const html = `
@@ -338,7 +335,6 @@ app.post('/api/contact', rateLimit, async (req, res) => {
         </table>
         <h3 style="margin:24px 0 8px;font-family:Georgia,serif;color:#1d2540">Message</h3>
         <div style="white-space:pre-wrap;background:#faf8f3;border-left:3px solid #b08940;padding:14px 16px;border-radius:4px;font-size:14px;line-height:1.6">${escapeHtml(message)}</div>
-        <p style="margin-top:24px;color:#9aa0b3;font-size:12px">IP: ${escapeHtml(ip)}</p>
       </div>
     `;
 
@@ -364,10 +360,7 @@ app.post('/api/contact', rateLimit, async (req, res) => {
       code: err.code,
       command: err.command,
       status: err.status,
-      response: err.response,
-      responseBody: err.responseBody,
       responseCode: err.responseCode,
-      message: err.message,
     });
     res.status(500).json({ ok: false, error: 'Something went wrong sending your message. Please call (315) 701-4400.' });
   }

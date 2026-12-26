@@ -4,7 +4,7 @@
   'use strict';
   const KEY = 'sg_cookie_consent';
   const HISTORY = 'sg_cookie_consent_history';
-  const VERSION = '2026-10-28';
+  const VERSION = '2026-12-26';
   const MAX_AGE = 180 * 24 * 60 * 60 * 1000;
   const GA = 'G-9PGM0017B6';
   const denied = { essential: true, analytics: false, functional: false, advertising: false };
@@ -84,7 +84,15 @@
       loaded = true;
       queue('set', 'linker', { domains: ['syracusegrand.com', 'reservations.verticalbooking.com'] });
       queue('js', new Date());
+      const page = new URL(location.pathname, location.origin);
+      const params = new URLSearchParams(location.search);
+      for (const key of ['utm_source','utm_medium','utm_campaign']) {
+        const value = params.get(key);
+        if (value && /^[a-zA-Z0-9._ -]{1,80}$/.test(value)) page.searchParams.set(key, value);
+      }
       queue('config', GA, {
+        page_location: page.href,
+        page_referrer: document.referrer ? new URL(document.referrer).origin : '',
         allow_google_signals: false, allow_ad_personalization_signals: false,
         cookie_expires: 15552000
       });
@@ -127,7 +135,21 @@
   }
   window.SGConsent = { read, save, apply, history, defaults: denied, version: VERSION,
     has: category => current[category] === true };
+  // Clean stale records on the next visit, not only when the visitor saves again.
+  try {
+    if (!read() && localStorage.getItem(KEY) !== null) localStorage.removeItem(KEY);
+    if (localStorage.getItem(HISTORY) !== null) {
+      const active = history();
+      if (active.length) localStorage.setItem(HISTORY, JSON.stringify(active));
+      else localStorage.removeItem(HISTORY);
+    }
+  } catch (_) { /* Storage can be disabled. */ }
   apply(read() || denied);
+  window.addEventListener('pageshow', event => {
+    if (!event.persisted) return;
+    const next = read() || denied;
+    if (current.analytics !== next.analytics || current.functional !== next.functional) location.reload();
+  });
   document.addEventListener('DOMContentLoaded', syncEmbeds);
   document.addEventListener('click', event => {
     if (event.target.closest('[data-enable-map]')) save({ ...current, functional: true }, 'enable-map');

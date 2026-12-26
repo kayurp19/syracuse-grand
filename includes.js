@@ -194,21 +194,19 @@ function renderFooter() {
     if (!a || !a.href) return;
     if (a.href.indexOf('reservations.verticalbooking.com') !== -1) {
       trackEvent('book_now', {
-        link_url: a.href,
+        link_url: a.origin + a.pathname,
         link_text: (a.textContent || '').trim().slice(0, 60),
-        page_location: window.location.href,
+        page_location: location.origin + location.pathname,
       });
     } else if (a.href.indexOf('tel:') === 0) {
       trackEvent('phone_click', {
-        phone: a.href.replace('tel:', ''),
         link_text: (a.textContent || '').trim().slice(0, 60),
-        page_location: window.location.href,
+        page_location: location.origin + location.pathname,
       });
     } else if (a.href.indexOf('mailto:') === 0) {
       trackEvent('email_click', {
-        email: a.href.replace('mailto:', '').split('?')[0],
         link_text: (a.textContent || '').trim().slice(0, 60),
-        page_location: window.location.href,
+        page_location: location.origin + location.pathname,
       });
     }
   }, { passive: true });
