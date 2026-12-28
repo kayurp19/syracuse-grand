@@ -109,6 +109,7 @@ function renderFooter() {
           <h4>Hotels in Syracuse</h4>
           <ul>
             <li><a href="/hotels-syracuse-ny">Hotels in Syracuse, NY</a></li>
+            <li><a href="/hotels-liverpool-ny">Hotels in Liverpool, NY</a></li>
             <li><a href="/hotels-near-syracuse-airport">Near Syracuse Airport</a></li>
             <li><a href="/hotels-near-destiny-usa">Near Destiny USA</a></li>
             <li><a href="/hotels-near-syracuse-university">Near Syracuse University</a></li>
