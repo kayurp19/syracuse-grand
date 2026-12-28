@@ -374,7 +374,7 @@ function setCaching(res, filePath) {
     res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
   } else if (ext === '.html' || ext === '') {
     res.setHeader('Cache-Control', 'public, max-age=300, must-revalidate');
-  } else if (filePath.endsWith('sitemap.xml') || filePath.endsWith('robots.txt')) {
+  } else if (filePath.endsWith('sitemap.xml') || filePath.endsWith('robots.txt') || filePath.endsWith('llms.txt')) {
     res.setHeader('Cache-Control', 'public, max-age=3600');
   }
 }
@@ -441,7 +441,7 @@ app.get('*', (req, res, next) => {
 
 /* ---------- Serve static files (with .html fallback like Caddy try_files) ---------- */
 const publicRootFiles = new Set(fs.readdirSync(ROOT).filter(n => n.endsWith('.html'))
-  .concat(['app.js','consent-init.js','consent.css','contact-form.js','cookies.js','home-stays.css','home-stays.js','includes.js','style.css','robots.txt','sitemap.xml','07194bb832f14a978ec54c7a77c02b8e.txt']));
+  .concat(['app.js','consent-init.js','consent.css','contact-form.js','cookies.js','home-stays.css','home-stays.js','includes.js','style.css','robots.txt','llms.txt','sitemap.xml','07194bb832f14a978ec54c7a77c02b8e.txt']));
 app.use((req,res,next) => {
   const p = req.path;
   if (p === '/' || p === '/blog' || p === '/blog/' || /^\/(?:assets|blog)\/[a-zA-Z0-9_./% -]+$/.test(p) && !/(?:%2e|%2f|%5c|\.\.)/i.test(p) ||
