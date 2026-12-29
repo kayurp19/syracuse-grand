@@ -53,4 +53,4 @@
 - [Pet-friendly stays](https://www.syracusegrand.com/pet-friendly-hotels-syracuse): Pet policy and dog walks
 - [Near Micron, Clay NY](https://www.syracusegrand.com/hotels-near-micron-clay-ny): Work stays
 - [Local area](https://www.syracusegrand.com/local-area): Things to do and places to eat
-- [Blog](https://www.syracusegrand.com/blog/index.html): Local guides
+- [Blog](https://www.syracusegrand.com/blog/): Local guides
