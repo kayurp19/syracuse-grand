@@ -77,19 +77,21 @@ function renderFooter() {
         <div>
           <h4>Stay</h4>
           <ul>
-            <li><a href="../rooms.html">Rooms</a></li>
-            <li><a href="../amenities.html">Amenities</a></li>
-            <li><a href="../meetings.html">Meetings</a></li>
-            <li><a href="../groups.html">Groups</a></li>
+            <li><a href="/rooms">Rooms</a></li>
+            <li><a href="/amenities">Amenities</a></li>
+            <li><a href="/meetings">Meetings</a></li>
+            <li><a href="/groups">Groups</a></li>
           </ul>
         </div>
         <div>
-          <h4>Explore</h4>
+          <h4>Hotels in Syracuse</h4>
           <ul>
-            <li><a href="../local-area.html">Local Area</a></li>
-            <li><a href="./index.html">Journal</a></li>
-            <li><a href="../contact.html">Contact</a></li>
-            <li><a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">Book Now</a></li>
+            <li><a href="/hotels-syracuse-ny">Hotels in Syracuse, NY</a></li>
+            <li><a href="/hotels-liverpool-ny">Hotels in Liverpool, NY</a></li>
+            <li><a href="/hotels-near-syracuse-airport">Near Syracuse Airport</a></li>
+            <li><a href="/hotels-near-destiny-usa">Near Destiny USA</a></li>
+            <li><a href="/hotels-near-syracuse-university">Near Syracuse University</a></li>
+            <li><a href="/local-area">Things to do in Syracuse</a></li>
           </ul>
         </div>
       </div>
