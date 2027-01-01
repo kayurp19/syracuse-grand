@@ -71,6 +71,15 @@
   }
 
   function apply(state) {
+    // A loaded tag can flush previously queued hits on pagehide despite ga-disable.
+    // Restrict this outgoing document before updating the tag. The fresh document
+    // loads under the saved preferences without inheriting this temporary policy.
+    if (loaded && current.analytics && !state.analytics) {
+      const policy = document.createElement('meta');
+      policy.httpEquiv = 'Content-Security-Policy';
+      policy.content = "connect-src 'self'; img-src 'self' data: blob:; script-src 'self' 'unsafe-inline'";
+      document.head.appendChild(policy);
+    }
     current = { ...denied, ...state, advertising: false };
     window['ga-disable-' + GA] = !current.analytics;
     if (!current.analytics) clearAnalyticsCookies();
@@ -148,7 +157,10 @@
   window.addEventListener('pageshow', event => {
     if (!event.persisted) return;
     const next = read() || denied;
-    if (current.analytics !== next.analytics || current.functional !== next.functional) location.reload();
+    if (current.analytics !== next.analytics || current.functional !== next.functional) {
+      if (current.analytics && !next.analytics) apply(next);
+      location.reload();
+    }
   });
   document.addEventListener('DOMContentLoaded', syncEmbeds);
   document.addEventListener('click', event => {
